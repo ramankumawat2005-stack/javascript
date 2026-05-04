@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // String Methods in JavaScript
+        let str = "Hello, World!";
+        // 1. length
+        console.log(str.length); // Output: 13
+        // 2. toUpperCase
+        console.log(str.toUpperCase()); // Output: "HELLO, WORLD!"
+        // 3. toLowerCase
+        console.log(str.toLowerCase()); // Output: "hello, world!"
+        // 4. indexOf
+        console.log(str.indexOf("World")); // Output: 7
+        // 5. slice
+        console.log(str.slice(0, 5)); // Output: "Hello"
+        // 6. substring
+        console.log(str.substring(7, 12)); // Output: "World"
+        // 7. replace
+        console.log(str.replace("World", "JavaScript")); // Output: "Hello, JavaScript!"
+        // 8. split
+        console.log(str.split(", ")); // Output: ["Hello", "World!"]
+        // 9. trim
+        let strWithSpaces = "   Hello, World!   ";
+        console.log(strWithSpaces.trim()); // Output: "Hello, World!"
+
+        // 10. includes
+        console.log(str.includes("Hello")); // Output: true
+        // 11. startsWith
+        console.log(str.startsWith("Hello")); // Output: true
+        // 12. endsWith
+        console.log(str.endsWith("!")); // Output: true
+        // 13. charAt
+        console.log(str.charAt(0)); // Output: "H"
+        // 14. charCodeAt
+        console.log(str.charCodeAt(0)); // Output: 72 (ASCII code for
+        // 15. concat
+        let str1 = "Hello";
+        let str2 = "World";
+        console.log(str1.concat(", ", str2, "!")); // Output: "Hello, World!"
+        // 16. repeat
+        console.log(str1.repeat(3)); // Output: "HelloHelloHello"
+        // 17. padStart
+        console.log(str1.padStart(10, "*")); // Output: "*****Hello"
+        // 18. padEnd
+        console.log(str1.padEnd(10, "*")); // Output: "Hello*****"
+        // 19. match
+        let regex = /o/g;
+        console.log(str.match(regex)); // Output: ["o", "o"]
+        // 20. search
+        console.log(str.search(/World/)); // Output: 7
+        // 21. lastIndexOf
+        console.log(str.lastIndexOf("o")); // Output: 8
+
+        // 22. localeCompare
+        let strA = "apple";
+        let strB = "banana";
+        console.log(strA.localeCompare(strB)); // Output: -1 (because "apple" comes before "banana")
+
+        // 23. normalize
+        let strWithAccents = "café";
+        console.log(strWithAccents.normalize("NFD").replace(/[\u0300-\u036f]/g, "")); // Output: "cafe"
+
+
+
+
+
+        
+
+        // Array of string methods
+        const stringMethods = [
+            "length",
+            "toUpperCase",
+            "toLowerCase",
+            "indexOf",
+            "slice",
+            "substring",
+            "replace",
+            "split",
+            "trim",
+            "includes",
+            "startsWith",
+            "endsWith",
+            "charAt",
+            "charCodeAt",
+            "concat",
+            "repeat",
+            "padStart",
+            "padEnd",
+            "match",
+            "search",
+            "lastIndexOf",
+            "localeCompare",
+            "normalize"
+        ];
+
+        console.log("String Methods in JavaScript:");
+        stringMethods.forEach(method => {
+            console.log(method);
+        });
+
+        // Example of using a string method in a function
+        function capitalizeFirstLetter(str) {
+            return str.charAt(0).toUpperCase() + str.slice(1);
+        }
+        console.log(capitalizeFirstLetter("hello")); // Output: "Hello"
+
+        
+        
+        
+
+    </script>
+</body>
+</html>
